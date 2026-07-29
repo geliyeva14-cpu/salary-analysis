@@ -9,7 +9,7 @@ Data Science sahəsində əmək haqqını təsir edən amilləri analiz etmişə
 - **Excel/CSV** — Məlumat mənbəyi
 
 ## 📊 Dashboard
-
+![Dashboard](Screenshot%202026-07-29%20171551.png)
 
 ## 🔍 Əsas tapıntılar
 - Şirkət ölçüsü ilə əmək haqqı arasında güclü korrelyasiya var
